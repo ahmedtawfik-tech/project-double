@@ -25,9 +25,9 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run one simulated session and write the snapshot
+      - name: Replay one window of the sample data and write the snapshot
         run: |
-          python3 main.py live --tick 0 --snapshot-every 600 --publish-every 99999 --no-publish --once
+          python3 main.py live --tick 0 --snapshot-every 600 --publish-every 99999 --no-publish --once --window-bars 520 --offset auto
 
       - name: Commit the snapshot if it changed
         run: |
