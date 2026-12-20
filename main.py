@@ -100,7 +100,8 @@ def cmd_live(args) -> None:
 
     path = args.csv or DEFAULT_CSV
     live_run(path, tick=args.tick, publish_every=args.publish_every,
-             snapshot_every=args.snapshot_every, publish=not args.no_publish, once=args.once)
+             snapshot_every=args.snapshot_every, publish=not args.no_publish,
+             once=args.once, offset=args.offset, window_bars=args.window_bars)
 
 
 def cmd_test(args) -> None:
@@ -140,6 +141,10 @@ def main() -> None:
     p_live.add_argument("--snapshot-every", type=float, default=60.0)
     p_live.add_argument("--publish-every", type=float, default=600.0)
     p_live.add_argument("--no-publish", action="store_true")
+    p_live.add_argument("--window-bars", type=int, default=0,
+                        help="replay only this many bars (0 = the whole file)")
+    p_live.add_argument("--offset", default="0",
+                        help="first bar of the window, or 'auto' to pick a new one per run")
     p_live.add_argument("--once", action="store_true")
     p_live.set_defaults(func=cmd_live)
 

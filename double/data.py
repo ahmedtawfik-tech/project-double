@@ -66,6 +66,8 @@ class Dataset:
     timeline: List[Tuple[datetime, str, int]]
     interval_minutes: Dict[str, float]
     source: str = "sample"
+    source_offset: int = 0
+    source_total_bars: int = 0
 
     def symbols(self) -> List[str]:
         return sorted(self.candles.keys())
@@ -283,8 +285,8 @@ def load_csv_file(path: str) -> Dataset:
 
 
 def dataset_summary(dataset: Dataset) -> Dict[str, object]:
-    first = dataset.timeline[0][0].isoformat() if dataset.timeline else None
-    last = dataset.timeline[-1][0].isoformat() if dataset.timeline else None
+    first = dataset.timeline[0][0].isoformat(sep=" ") if dataset.timeline else None
+    last = dataset.timeline[-1][0].isoformat(sep=" ") if dataset.timeline else None
     gaps = sum(1 for s in dataset.candles.values() for c in s if c.gap_before)
     return {
         "source": dataset.source,
@@ -295,3 +297,39 @@ def dataset_summary(dataset: Dataset) -> Dict[str, object]:
         "interval_minutes": dataset.interval_minutes,
         "gaps": gaps,
     }
+
+
+def slice_by_index(dataset: Dataset, start_index: int, count: int) -> Dataset:
+    """Take one chronological window out of a dataset, keeping every symbol.
+
+    Used so each scheduled run replays a different slice of the same sample
+    file. The file itself is never modified. The window keeps its own gap
+    flags, and records where it came from so the snapshot is attributable.
+    """
+    total = len(dataset.timeline)
+    if total == 0:
+        raise ValueError("dataset has no bars")
+    start = max(0, min(int(start_index), max(0, total - 1)))
+    count = max(2, min(int(count), total - start))
+    selected = dataset.timeline[start:start + count]
+
+    per_symbol: Dict[str, List[Candle]] = {}
+    for ts, symbol, idx in selected:
+        per_symbol.setdefault(symbol, []).append(dataset.candles[symbol][idx])
+    for symbol in list(per_symbol):
+        if len(per_symbol[symbol]) < 2:
+            del per_symbol[symbol]
+    if not per_symbol:
+        raise ValueError("window holds fewer than 2 bars for every symbol")
+
+    timeline = []
+    for symbol, series in per_symbol.items():
+        for i, candle in enumerate(series):
+            timeline.append((candle.ts, symbol, i))
+    timeline.sort(key=lambda x: (x[0], x[1]))
+
+    window = Dataset(candles=per_symbol, timeline=timeline,
+                     interval_minutes={s: dataset.interval_minutes.get(s, 0) for s in per_symbol},
+                     source=dataset.source, source_offset=start,
+                     source_total_bars=dataset.source_total_bars or total)
+    return annotate_gaps(window)

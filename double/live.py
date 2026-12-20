@@ -16,7 +16,7 @@ from datetime import datetime
 from typing import Optional
 
 from .config import Config
-from .data import load_csv_file
+from .data import load_csv_file, slice_by_index
 from .desk import Desk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -28,8 +28,20 @@ def _stamp(msg: str) -> None:
     print("[%s] %s" % (datetime.now().strftime("%H:%M:%S"), msg), flush=True)
 
 
+def auto_offset(total_bars: int, window_bars: int, slot_minutes: int = 15) -> int:
+    """Pick a different starting point for each scheduled slot.
+
+    Deterministic for a given slot, spread across the file (prime stride), so
+    every run replays a different slice while staying reproducible.
+    """
+    max_start = max(1, total_bars - window_bars)
+    slot = int(time.time() // (slot_minutes * 60))
+    return (slot * 137) % max_start
+
+
 def run(csv_path: str, tick: float = 0.25, publish_every: float = 600.0,
-        snapshot_every: float = 60.0, publish: bool = True, once: bool = False) -> None:
+        snapshot_every: float = 60.0, publish: bool = True, once: bool = False,
+        offset: str = "0", window_bars: int = 0) -> None:
     from . import publish as publisher
 
     token = ""
@@ -43,13 +55,21 @@ def run(csv_path: str, tick: float = 0.25, publish_every: float = 600.0,
 
     repo = os.environ.get("PROJECT_DOUBLE_REPO", "ahmedtawfik-tech/project-double")
     dataset = load_csv_file(csv_path)
+    if window_bars and len(dataset.timeline) > window_bars:
+        if str(offset).lower() == "auto":
+            start = auto_offset(len(dataset.timeline), window_bars)
+        else:
+            start = int(offset or 0)
+        dataset = slice_by_index(dataset, start, window_bars)
     desk = Desk(dataset, Config())
     desk.engine.running = True
     last_snapshot = 0.0
     last_publish = 0.0
     session = 1
-    _stamp("session %d started on %s (%d bars)" % (session, os.path.basename(csv_path),
-                                                   len(dataset.timeline)))
+    _stamp("session %d started on %s: %d bars from %s to %s (offset %d of %d)"
+           % (session, os.path.basename(csv_path), len(dataset.timeline),
+              dataset.timeline[0][0], dataset.timeline[-1][0],
+              dataset.source_offset, dataset.source_total_bars or len(dataset.timeline)))
 
     while True:
         if not desk.engine.finished:

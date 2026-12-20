@@ -183,7 +183,14 @@
 
     var data = snap.data || {};
     var cfg = snap.config || {};
+    var win = snap.window || {};
+    var winLine = win.start
+      ? "النافذة المعروضة: " + esc(win.start) + " إلى " + esc(win.end) + " · " + esc(win.bars) +
+        " شمعة من أصل " + esc(win.source_total_bars) + " (تبدأ من الشمعة " +
+        (Number(win.offset_bars || 0) + 1) + ") · الملف: " + esc(win.source || "")
+      : "";
     document.getElementById("footer").innerHTML =
+      (winLine ? winLine + "<br>" : "") +
       "البيانات: " + esc((data.symbols || []).join("، ")) + " · " + (data.bars || 0) +
       " شمعة · " + esc(data.first_ts || "") + " إلى " + esc(data.last_ts || "") +
       " · فجوات: " + (data.gaps || 0) + "<br>" +
@@ -192,7 +199,8 @@
       " · صحة الإعدادات: " + (cfg.valid ? "صالحة" : "غير صالحة") +
       "<br>هذه الصفحة تعرض نسخة ثابتة من حالة المحرك، وتتحدث تلقائيًا عند نشر لقطة جديدة.";
 
-    var info = "التقدم: " + (run.progress_pct || 0) + "% · " + (run.cursor || 0) + " / " +
+    var info = (winLine ? winLine + "<br>" : "") +
+      "التقدم: " + (run.progress_pct || 0) + "% · " + (run.cursor || 0) + " / " +
       (run.total_bars || 0) + " شمعة · آخر شمعة في المحاكاة: " + esc(run.now || "");
     if ((run.errors || []).length) info += " · أخطاء: " + esc(run.errors.join(" | "));
     document.getElementById("runInfo").innerHTML = info;

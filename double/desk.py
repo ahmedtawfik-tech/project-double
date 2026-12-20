@@ -57,6 +57,15 @@ class Desk:
     def snapshot(self) -> Dict[str, Any]:
         self._refresh_readouts()
         snap = self.engine.snapshot()
+        data = snap.get("data") or {}
+        snap["window"] = {
+            "source": self.dataset.source,
+            "start": data.get("first_ts"),
+            "end": data.get("last_ts"),
+            "bars": data.get("bars"),
+            "offset_bars": self.dataset.source_offset,
+            "source_total_bars": self.dataset.source_total_bars or data.get("bars"),
+        }
         snap["learn"] = self._cache.get("learn") or {}
         snap["improve"] = self._cache.get("improve") or {}
         snap["research"] = self._cache.get("research") or {"ok": False, "error": "لم تُجرَ المقارنة بعد."}
