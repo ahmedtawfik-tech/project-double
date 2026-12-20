@@ -79,8 +79,6 @@ def run(csv_path: str, tick: float = 0.25, publish_every: float = 600.0,
                 json.dump({"session": session, "cursor": desk.engine.cursor,
                            "finished": desk.engine.finished,
                            "at": datetime.now().isoformat(timespec="seconds")}, fh)
-        if once and desk.engine.finished:
-            return
         if desk.engine.finished:
             try:
                 desk.write_snapshot(SNAPSHOT)
@@ -92,6 +90,8 @@ def run(csv_path: str, tick: float = 0.25, publish_every: float = 600.0,
                 _stamp("final publish failed: %s" % exc)
             _stamp("session %d finished: net %.2f on %d trades; restarting in 60s"
                    % (session, desk.engine.stats()["net_pnl"], len(desk.engine.trades)))
+            if once:
+                return
             time.sleep(60)
             session += 1
             desk.reset()
