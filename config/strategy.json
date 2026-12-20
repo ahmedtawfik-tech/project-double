@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "breakout_lookback": 20,
+  "volume_multiplier": 1.5,
+  "volume_lookback": 20,
+  "trend_fast": 8,
+  "trend_slow": 21,
+  "atr_period": 14,
+  "stop_buffer_atr": 0.25,
+  "swing_lookback": 10,
+  "reward_risk": 2.0,
+  "min_bars_required": 30,
+  "max_hold_bars": 60
+}

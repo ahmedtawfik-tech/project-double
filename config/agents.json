@@ -1,0 +1,21 @@
+{
+  "mode": "offline_rule_based",
+  "note": "offline_rule_based needs no API key. 'optional_ai' adds commentary only; its text is untrusted data and can never approve, resize or place an order.",
+  "optional_ai": {
+    "enabled": false,
+    "provider": "openai_compatible",
+    "base_url": "",
+    "model": "",
+    "max_tokens": 400,
+    "timeout_seconds": 20,
+    "monthly_usage_cap_calls": 200
+  },
+  "agents": {
+    "scout": {"enabled": true, "description": "Market discovery"},
+    "analyst": {"enabled": true, "description": "Setup review"},
+    "risk": {"enabled": true, "description": "Deterministic independent veto"},
+    "execute": {"enabled": true, "description": "Simulation only"},
+    "learn": {"enabled": true, "description": "Trade journal"},
+    "improve": {"enabled": true, "description": "Test proposed changes"}
+  }
+}

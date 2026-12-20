@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "app": "PROJECT DOUBLE",
+  "label": "DEMO · SIMULATED",
+  "version": "1.0.0",
+  "mode": "offline_rule_based",
+  "generated_at": "2026-12-20T16:59:02",
+  "generated_at_epoch": 1797778742062,
+  "warning": "نظام محاكاة تعليمي. كل الأرقام افتراضية ولا يوجد أي اتصال بوسيط حقيقي."
+ },
+ "run": {
+  "running": true,
+  "finished": false,
+  "progress_pct": 0.06,
+  "cursor": 1,
+  "total_bars": 1560,
+  "now": "2026-11-02 09:00:00",
+  "errors": []
+ },
+ "data": {
+  "source": "sample_candles.csv",
+  "symbols": [
+   "EURUSD",
+   "XAUUSD"
+  ],
+  "bars": 1560,
+  "first_ts": "2026-11-02T09:00:00",
+  "last_ts": "2026-11-13T15:25:00",
+  "interval_minutes": {
+   "EURUSD": 5.0,
+   "XAUUSD": 5.0
+  },
+  "gaps": 0
+ },
+ "config": {
+  "strategy": {
+   "version": 1,
+   "breakout_lookback": 20,
+   "volume_multiplier": 1.5,
+   "volume_lookback": 20,
+   "trend_fast": 8,
+   "trend_slow": 21,
+   "atr_period": 14,
+   "stop_buffer_atr": 0.25,
+   "swing_lookback": 10,
+   "reward_risk": 2.0,
+   "min_bars_required": 30,
+   "max_hold_bars": 60
+  },
+  "risk": {
+   "version": 1,
+   "max_position_pct_equity": 25.0,
+   "max_total_exposure_pct": 60.0,
+   "max_open_positions": 2,
+   "risk_per_trade_pct": 1.0,
+   "max_drawdown_pct": 15.0,
+   "max_bars_approval_age": 2,
+   "min_stop_distance_pct": 0.05,
+   "max_stop_distance_pct": 2.0,
+   "fee_bps_per_side": 2.0,
+   "slippage_bps_per_side": 1.5,
+   "max_gap_multiple": 2.0
+  },
+  "valid": true,
+  "errors": []
+ },
+ "stats": {
+  "starting_cash": 10000.0,
+  "cash": 10000.0,
+  "equity": 10000.0,
+  "net_pnl": 0.0,
+  "net_pnl_pct": 0.0,
+  "gross_realized": 0,
+  "fees_paid": 0,
+  "max_drawdown": 0.0,
+  "max_drawdown_pct": 0.0,
+  "trades": 0,
+  "wins": 0,
+  "losses": 0,
+  "win_rate": 0.0,
+  "avg_win": 0.0,
+  "avg_loss": 0.0,
+  "profit_factor": null,
+  "rejections": 0,
+  "open_positions": 0,
+  "exposure": 0,
+  "target": 20000.0,
+  "target_note": "هدف تجريبي افتراضي، وليس توقعًا أو وعدًا بأي عائد."
+ },
+ "agents": [
+  {
+   "name": "scout",
+   "name_ar": "المستكشف",
+   "state": "NO_SETUP",
+   "message": "تاريخ غير كافٍ: 1 شمعة متاحة والمطلوب 30.",
+   "runs": 1,
+   "last_run": "2026-11-02 09:00:00",
+   "counters": {
+    "no_setup": 1
+   }
+  },
+  {
+   "name": "analyst",
+   "name_ar": "المحلل",
+   "state": "IDLE",
+   "message": "لم يبدأ التشغيل بعد.",
+   "runs": 0,
+   "last_run": null,
+   "counters": {}
+  },
+  {
+   "name": "risk",
+   "name_ar": "إدارة المخاطر",
+   "state": "IDLE",
+   "message": "لم يبدأ التشغيل بعد.",
+   "runs": 0,
+   "last_run": null,
+   "counters": {}
+  },
+  {
+   "name": "execute",
+   "name_ar": "التنفيذ",
+   "state": "IDLE",
+   "message": "لم يبدأ التشغيل بعد.",
+   "runs": 0,
+   "last_run": null,
+   "counters": {}
+  },
+  {
+   "name": "learn",
+   "name_ar": "التعلّم",
+   "state": "IDLE",
+   "message": "قرأ 0 صفقة مغلقة و0 إعدادًا مرفوضًا.",
+   "runs": 1,
+   "last_run": "2026-11-02 09:00:00",
+   "counters": {}
+  },
+  {
+   "name": "improve",
+   "name_ar": "التطوير",
+   "state": "IDLE",
+   "message": "حجم العينة صغير (1 صفقة). لا تعديل بلا دليل.",
+   "runs": 1,
+   "last_run": "2026-11-02 09:00:00",
+   "counters": {}
+  }
+ ],
+ "positions": [],
+ "journal": [],
+ "rejections": [],
+ "orders": [],
+ "equity_curve": [
+  [
+   "2026-11-02 09:00:00",
+   10000.0
+  ]
+ ],
+ "counts": {
+  "journal_total": 0,
+  "rejections_total": 0
+ },
+ "learn": {
+  "observations": [
+   "عدد الصفقات المغلقة: 0، صافي النتيجة 0.00 بعد التكاليف (0.00% من رأس المال الافتراضي).",
+   "إجمالي التكاليف المدفوعة (عمولات وانزلاق محتسب في أسعار التنفيذ): 0.00.",
+   "أقصى تراجع: 0.00 (0.00%).",
+   "عدد الإعدادات المرفوضة: 0."
+  ],
+  "hypotheses": [],
+  "sample_size": 0,
+  "note": "ما سبق ملاحظات وفرضيات، وليس نصيحة استثمارية ولا وعدًا بنتيجة."
+ },
+ "improve": {
+  "status": "NO_PROPOSAL",
+  "reason": "حجم العينة صغير (1 صفقة). لا تعديل بلا دليل.",
+  "set": {}
+ },
+ "research": {
+  "ok": false,
+  "error": "لم تُجرَ المقارنة بعد."
+ }
+}

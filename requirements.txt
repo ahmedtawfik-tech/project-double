@@ -1,0 +1,5 @@
+# PROJECT DOUBLE - no third-party dependencies.
+# The app runs on the Python standard library only (Python 3.9+).
+# Optional AI commentary (see README, section "الذكاء الاصطناعي الاختياري")
+# uses only urllib from the standard library, so no key and no install is
+# required for the offline demo.

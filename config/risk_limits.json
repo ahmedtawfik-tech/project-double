@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "max_position_pct_equity": 25.0,
+  "max_total_exposure_pct": 60.0,
+  "max_open_positions": 2,
+  "risk_per_trade_pct": 1.0,
+  "max_drawdown_pct": 15.0,
+  "max_bars_approval_age": 2,
+  "min_stop_distance_pct": 0.05,
+  "max_stop_distance_pct": 2.0,
+  "fee_bps_per_side": 2.0,
+  "slippage_bps_per_side": 1.5,
+  "max_gap_multiple": 2.0
+}
