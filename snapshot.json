@@ -4,8 +4,8 @@
   "label": "DEMO · SIMULATED",
   "version": "1.0.0",
   "mode": "offline_rule_based",
-  "generated_at": "2026-12-20T17:01:50",
-  "generated_at_epoch": 1797778910360,
+  "generated_at": "2026-12-20T17:02:12",
+  "generated_at_epoch": 1797778932250,
   "warning": "نظام محاكاة تعليمي. كل الأرقام افتراضية ولا يوجد أي اتصال بوسيط حقيقي."
  },
  "run": {
