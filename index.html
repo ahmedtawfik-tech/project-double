@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROJECT DOUBLE — مكتب تداول تجريبي</title>
+<style>
+:root{
+  --bg:#0b1020; --card:#141b2f; --card2:#1b2440; --line:#26314f;
+  --txt:#e8edf7; --dim:#93a1c0; --green:#34d399; --red:#f87171;
+  --amber:#fbbf24; --blue:#60a5fa; --violet:#a78bfa;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);
+  font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+.wrap{max-width:1180px;margin:0 auto;padding:16px 14px 60px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.94);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.top-in{max-width:1180px;margin:0 auto;padding:10px 14px;display:flex;flex-wrap:wrap;
+  gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:19px;letter-spacing:.5px}
+.brand small{display:block;font-weight:400;color:var(--dim);font-size:12px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--dim);white-space:nowrap}
+.badge.demo{background:#3b1d1d;border-color:#7f2d2d;color:#fca5a5;font-weight:700}
+.badge.live{background:#0f2f26;border-color:#1f6b52;color:#6ee7b7}
+.badge.stale{background:#3a2a10;border-color:#8a6114;color:#fcd34d}
+.warn{background:#3b1d1d;border:1px solid #7f2d2d;color:#fecaca;border-radius:12px;
+  padding:10px 14px;font-size:13.5px;margin:14px 0}
+.grid{display:grid;gap:12px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(165px,1fr));margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h2{font-size:15px;margin:0 0 10px;color:var(--txt);display:flex;
+  justify-content:space-between;align-items:center;gap:8px}
+.card h2 span.hint{font-size:11.5px;color:var(--dim);font-weight:400}
+.kpi .label{color:var(--dim);font-size:12.5px}
+.kpi .value{font-size:23px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi .sub{font-size:11.5px;color:var(--dim)}
+.pos{color:var(--green)} .neg{color:var(--red)} .amber{color:var(--amber)} .dim{color:var(--dim)}
+section{margin-top:16px}
+.two{grid-template-columns:1.35fr 1fr}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:12px;white-space:nowrap}
+tbody tr:hover{background:var(--card2)}
+.num{font-variant-numeric:tabular-nums;direction:ltr;text-align:left;white-space:nowrap}
+.scroll{max-height:420px;overflow:auto}
+.agents{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.agent{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.agent .name{font-weight:700;font-size:14px}
+.agent .st{font-size:11px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);
+  display:inline-block;margin:6px 0 4px}
+.agent .msg{font-size:12px;color:var(--dim);min-height:34px}
+.agent .cnt{font-size:11px;color:var(--dim);margin-top:4px}
+.s-OK,.s-CANDIDATE,.s-PROPOSAL,.s-APPROVED,.s-QUEUED,.s-FILLED{background:#0f2f26;border-color:#1f6b52;color:#6ee7b7}
+.s-REJECT,.s-REJECTED,.s-ERROR{background:#3b1d1d;border-color:#7f2d2d;color:#fca5a5}
+.s-NO_SETUP,.s-IDLE{background:#1d2438;color:#93a1c0}
+.s-BLOCKED{background:#3a2a10;border-color:#8a6114;color:#fcd34d}
+.bar{height:9px;background:#0e1425;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#60a5fa)}
+button{font-family:inherit;font-size:13px;padding:8px 14px;border-radius:10px;cursor:pointer;
+  background:var(--card2);color:var(--txt);border:1px solid var(--line)}
+button:hover:not(:disabled){border-color:#3d4b74}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.primary{background:#14532d;border-color:#1f6b52;color:#d1fae5}
+button.danger{background:#4c1d1d;border-color:#7f2d2d;color:#fecaca}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.note{font-size:12px;color:var(--dim);margin-top:8px}
+footer{margin-top:26px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+.empty{color:var(--dim);font-size:13px;padding:10px 0}
+.pill{font-size:11px;padding:1px 7px;border-radius:999px;background:#1d2438;color:var(--dim)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand">PROJECT DOUBLE
+    <small>مكتب تداول تجريبي بستة وكلاء — محاكاة تعليمية</small></div>
+  <div class="badges">
+    <span class="badge demo">DEMO · SIMULATED</span>
+    <span class="badge" id="runState">…</span>
+    <span class="badge" id="snapAge">…</span>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <div class="warn" id="warnBox">
+    <strong>محاكاة فقط.</strong> كل الأرقام افتراضية، ورأس المال وهمي، ولا يوجد أي اتصال بوسيط حقيقي ولا أي أمر حقيقي.
+    الهدف الظاهر (20,000 دولار) هدف تجريبي للعرض وليس توقعًا ولا وعدًا بأي عائد.
+  </div>
+
+  <div class="grid kpis" id="kpis"></div>
+
+  <section class="grid two">
+    <div class="card">
+      <h2>منحنى الرصيد الافتراضي <span class="hint" id="curveHint"></span></h2>
+      <div id="chart"></div>
+    </div>
+    <div class="card">
+      <h2>حالة الوكلاء الستة <span class="hint">مستقلون، والمخاطر لها حق النقض</span></h2>
+      <div class="grid agents" id="agents"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>الصفقات المفتوحة <span class="hint">محاكاة، تنفيذ عند افتتاح الشمعة التالية</span></h2>
+    <div id="positions"></div>
+  </section>
+
+  <section class="card">
+    <h2>سجل الصفقات المغلقة <span class="hint" id="journalHint"></span></h2>
+    <div class="scroll" id="journal"></div>
+    <div class="controls" style="margin-top:10px">
+      <button id="btnExport">تصدير السجل (CSV)</button>
+      <span class="note">التصدير من النسخة الحالية على الصفحة.</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>الإعدادات المرفوضة <span class="hint" id="rejHint"></span></h2>
+    <div class="scroll" id="rejections"></div>
+  </section>
+
+  <section class="grid two">
+    <div class="card">
+      <h2>ملاحظات التعلّم <span class="hint">وقائع أولًا، ثم فرضيات</span></h2>
+      <div id="learn"></div>
+    </div>
+    <div class="card">
+      <h2>التطوير — مقترح واحد <span class="hint">لا يُطبَّق تلقائيًا</span></h2>
+      <div id="improve"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>مقارنة البحث: الأساس مقابل المقترح <span class="hint">على بيانات تحقق منفصلة، وآخر 20% مختومة</span></h2>
+    <div id="research"></div>
+  </section>
+
+  <section class="card">
+    <h2>التحكم والتشغيل <span class="hint">يعمل هنا فقط داخل النسخة المحلية</span></h2>
+    <div class="controls">
+      <button class="primary" id="btnRun">تشغيل</button>
+      <button id="btnPause">إيقاف مؤقت</button>
+      <button id="btnStep">خطوة واحدة</button>
+      <button class="danger" id="btnReset">إعادة تعيين</button>
+    </div>
+    <div class="note" id="ctrlNote"></div>
+    <div class="note" id="runInfo"></div>
+  </section>
+
+  <footer id="footer"></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
