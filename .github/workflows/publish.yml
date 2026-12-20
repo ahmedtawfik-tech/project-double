@@ -1,0 +1,42 @@
+name: Publish simulated snapshot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run one simulated session and write the snapshot
+        run: |
+          python3 main.py live --tick 0 --snapshot-every 600 --publish-every 99999 --no-publish --once
+
+      - name: Commit the snapshot if it changed
+        run: |
+          git config user.name "project-double-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/snapshot.json
+          if git diff --cached --quiet; then
+            echo "snapshot unchanged; nothing to commit"
+          else
+            git commit -m "Update simulated snapshot"
+            git push
+          fi
