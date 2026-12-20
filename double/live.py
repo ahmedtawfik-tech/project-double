@@ -74,6 +74,7 @@ def run(csv_path: str, tick: float = 0.25, publish_every: float = 600.0,
                         desk.engine.cursor / max(1, len(dataset.timeline)) * 100))
             except Exception as exc:
                 _stamp("publish failed: %s" % exc)
+            os.makedirs(os.path.dirname(STATE), exist_ok=True)
             with open(STATE, "w", encoding="utf-8") as fh:
                 json.dump({"session": session, "cursor": desk.engine.cursor,
                            "finished": desk.engine.finished,
