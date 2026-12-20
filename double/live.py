@@ -82,6 +82,14 @@ def run(csv_path: str, tick: float = 0.25, publish_every: float = 600.0,
         if once and desk.engine.finished:
             return
         if desk.engine.finished:
+            try:
+                desk.write_snapshot(SNAPSHOT)
+                if publish:
+                    publisher.publish_dir(os.path.join(ROOT, "docs"), repo, token,
+                                          "Session %d complete" % session, only=["snapshot.json"])
+                    _stamp("published final snapshot of session %d" % session)
+            except Exception as exc:
+                _stamp("final publish failed: %s" % exc)
             _stamp("session %d finished: net %.2f on %d trades; restarting in 60s"
                    % (session, desk.engine.stats()["net_pnl"], len(desk.engine.trades)))
             time.sleep(60)
