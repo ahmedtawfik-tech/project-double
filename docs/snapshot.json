@@ -4,8 +4,8 @@
   "label": "DEMO · SIMULATED",
   "version": "1.0.0",
   "mode": "offline_rule_based",
-  "generated_at": "2026-12-23T13:12:07",
-  "generated_at_epoch": 1798031527052,
+  "generated_at": "2026-12-23T14:14:30",
+  "generated_at_epoch": 1798035270236,
   "warning": "نظام محاكاة تعليمي. كل الأرقام افتراضية ولا يوجد أي اتصال بوسيط حقيقي."
  },
  "run": {
@@ -14,7 +14,7 @@
   "progress_pct": 100.0,
   "cursor": 520,
   "total_bars": 520,
-  "now": "2026-11-09 11:35:00",
+  "now": "2026-11-12 14:55:00",
   "errors": []
  },
  "data": {
@@ -24,8 +24,8 @@
    "XAUUSD"
   ],
   "bars": 520,
-  "first_ts": "2026-11-04 09:30:00",
-  "last_ts": "2026-11-09 11:35:00",
+  "first_ts": "2026-11-09 12:50:00",
+  "last_ts": "2026-11-12 14:55:00",
   "interval_minutes": {
    "EURUSD": 5.0,
    "XAUUSD": 5.0
@@ -66,24 +66,24 @@
  },
  "stats": {
   "starting_cash": 10000.0,
-  "cash": 7934.73,
-  "equity": 10029.86,
-  "net_pnl": 29.8586,
-  "net_pnl_pct": 0.299,
-  "gross_realized": 41.5617,
-  "fees_paid": 9.396,
-  "max_drawdown": 11.95,
-  "max_drawdown_pct": 0.119,
-  "trades": 10,
-  "wins": 9,
-  "losses": 1,
-  "win_rate": 90.0,
-  "avg_win": 4.1731,
-  "avg_loss": -4.9724,
-  "profit_factor": 7.553,
-  "rejections": 35,
-  "open_positions": 1,
-  "exposure": 2095.12,
+  "cash": 5391.34,
+  "equity": 9976.27,
+  "net_pnl": -23.7348,
+  "net_pnl_pct": -0.237,
+  "gross_realized": -18.2787,
+  "fees_paid": 11.1033,
+  "max_drawdown": 32.86,
+  "max_drawdown_pct": 0.329,
+  "trades": 11,
+  "wins": 2,
+  "losses": 9,
+  "win_rate": 18.18,
+  "avg_win": 2.9148,
+  "avg_loss": -3.8106,
+  "profit_factor": 0.17,
+  "rejections": 22,
+  "open_positions": 2,
+  "exposure": 4584.92,
   "target": 20000.0,
   "target_note": "هدف تجريبي افتراضي، وليس توقعًا أو وعدًا بأي عائد."
  },
@@ -91,25 +91,25 @@
   {
    "name": "scout",
    "name_ar": "المستكشف",
-   "state": "NO_SETUP",
-   "message": "لا يوجد إعداد واضح على XAUUSD.",
+   "state": "CANDIDATE",
+   "message": "إعداد TREND_CHANGE على XAUUSD.",
    "runs": 520,
-   "last_run": "2026-11-09 11:35:00",
+   "last_run": "2026-11-12 14:55:00",
    "counters": {
-    "no_setup": 474,
-    "candidate": 46
+    "no_setup": 485,
+    "candidate": 35
    }
   },
   {
    "name": "analyst",
    "name_ar": "المحلل",
    "state": "REJECT",
-   "message": "مسافة الوقف 0.038% أقل من الحد الأدنى 0.050%.",
-   "runs": 46,
-   "last_run": "2026-11-09 11:20:00",
+   "message": "مسافة الوقف 0.035% أقل من الحد الأدنى 0.050%.",
+   "runs": 35,
+   "last_run": "2026-11-12 14:55:00",
    "counters": {
-    "proposal": 41,
-    "reject": 5
+    "proposal": 27,
+    "reject": 8
    }
   },
   {
@@ -117,1726 +117,1761 @@
    "name_ar": "إدارة المخاطر",
    "state": "REJECTED",
    "message": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "runs": 41,
-   "last_run": "2026-11-09 11:00:00",
+   "runs": 27,
+   "last_run": "2026-11-12 14:55:00",
    "counters": {
-    "approved": 11,
-    "rejected": 30
+    "approved": 13,
+    "rejected": 14
    }
   },
   {
    "name": "execute",
    "name_ar": "التنفيذ",
    "state": "FILLED",
-   "message": "تم تنفيذ أمر شراء محاكى: XAUUSD بسعر 2097.431558.",
-   "runs": 22,
-   "last_run": "2026-11-09 09:05:00",
+   "message": "تم تنفيذ أمر شراء محاكى: XAUUSD بسعر 2086.967468.",
+   "runs": 26,
+   "last_run": "2026-11-12 14:25:00",
    "counters": {
-    "queued": 11
+    "queued": 13
    }
   },
   {
    "name": "learn",
    "name_ar": "التعلّم",
    "state": "OK",
-   "message": "قرأ 10 صفقة مغلقة و35 إعدادًا مرفوضًا.",
+   "message": "قرأ 11 صفقة مغلقة و22 إعدادًا مرفوضًا.",
    "runs": 2,
-   "last_run": "2026-11-09 11:35:00",
+   "last_run": "2026-11-12 14:55:00",
    "counters": {}
   },
   {
    "name": "improve",
    "name_ar": "التطوير",
    "state": "PROPOSAL",
-   "message": "اقتراح واحد للمراجعة اليدوية: رفع نسبة الهدف إلى المخاطرة",
+   "message": "اقتراح واحد للمراجعة اليدوية: رفع عتبة الحجم في إعداد الاختراق",
    "runs": 2,
-   "last_run": "2026-11-09 11:35:00",
+   "last_run": "2026-11-12 14:55:00",
    "counters": {}
   }
  ],
  "positions": [
   {
+   "symbol": "EURUSD",
+   "qty": 2262,
+   "entry_price": 1.101815,
+   "stop": 1.099527,
+   "target": 1.105896,
+   "entry_ts": "2026-11-12 13:15:00",
+   "bars_held": 22,
+   "mark": 1.10475,
+   "unrealized": 6.6384
+  },
+  {
    "symbol": "XAUUSD",
    "qty": 1,
-   "entry_price": 2097.431558,
-   "stop": 2091.76768,
-   "target": 2107.81561,
-   "entry_ts": "2026-11-09 09:05:00",
-   "bars_held": 32,
-   "mark": 2095.12456,
-   "unrealized": -2.307
+   "entry_price": 2086.967468,
+   "stop": 2085.087672,
+   "target": 2089.788066,
+   "entry_ts": "2026-11-12 14:25:00",
+   "bars_held": 8,
+   "mark": 2085.97622,
+   "unrealized": -0.9912
   }
  ],
  "journal": [
   {
+   "trade_id": "TRD-00011",
+   "symbol": "EURUSD",
+   "setup_type": "VOLUME_SPIKE",
+   "qty": 2268,
+   "entry_ts": "2026-11-12 11:15:00",
+   "entry_price": 1.098475,
+   "exit_ts": "2026-11-12 12:50:00",
+   "exit_price": 1.100547,
+   "gross_pnl": 4.6996,
+   "fees": 0.9975,
+   "net_pnl": 3.7022,
+   "r_multiple": 1.195,
+   "exit_reason": "TARGET",
+   "bars_held": 20,
+   "proposal_id": "PROP-9F455C3228",
+   "order_id": "ORD-00011",
+   "risk_at_entry": 3.0975
+  },
+  {
    "trade_id": "TRD-00010",
    "symbol": "EURUSD",
-   "setup_type": "TREND_CHANGE",
-   "qty": 2284,
-   "entry_ts": "2026-11-06 12:55:00",
-   "entry_price": 1.096885,
-   "exit_ts": "2026-11-09 11:20:00",
-   "exit_price": 1.099395,
-   "gross_pnl": 5.7341,
-   "fees": 1.0033,
-   "net_pnl": 4.7309,
-   "r_multiple": 1.131,
-   "exit_reason": "TIME",
-   "bars_held": 60,
-   "proposal_id": "PROP-21C58FCA42",
+   "setup_type": "VOLUME_SPIKE",
+   "qty": 2273,
+   "entry_ts": "2026-11-11 15:05:00",
+   "entry_price": 1.096514,
+   "exit_ts": "2026-11-12 10:10:00",
+   "exit_price": 1.097889,
+   "gross_pnl": 3.125,
+   "fees": 0.9976,
+   "net_pnl": 2.1274,
+   "r_multiple": 0.921,
+   "exit_reason": "TARGET",
+   "bars_held": 20,
+   "proposal_id": "PROP-230D8D2831",
    "order_id": "ORD-00010",
-   "risk_at_entry": 4.1832
+   "risk_at_entry": 2.3104
   },
   {
    "trade_id": "TRD-00009",
    "symbol": "XAUUSD",
    "setup_type": "VOLUME_SPIKE",
    "qty": 1,
-   "entry_ts": "2026-11-06 10:00:00",
-   "entry_price": 2088.988051,
-   "exit_ts": "2026-11-06 14:55:00",
-   "exit_price": 2093.269602,
-   "gross_pnl": 4.2816,
-   "fees": 0.8365,
-   "net_pnl": 3.4451,
-   "r_multiple": 0.693,
-   "exit_reason": "TIME",
-   "bars_held": 60,
-   "proposal_id": "PROP-37FAB8231C",
+   "entry_ts": "2026-11-11 14:25:00",
+   "entry_price": 2094.686246,
+   "exit_ts": "2026-11-12 09:55:00",
+   "exit_price": 2092.006924,
+   "gross_pnl": -2.6793,
+   "fees": 0.8373,
+   "net_pnl": -3.5167,
+   "r_multiple": -1.487,
+   "exit_reason": "STOP",
+   "bars_held": 25,
+   "proposal_id": "PROP-0FBD6CAFA8",
    "order_id": "ORD-00009",
-   "risk_at_entry": 4.973
+   "risk_at_entry": 2.3655
   },
   {
    "trade_id": "TRD-00008",
    "symbol": "EURUSD",
-   "setup_type": "BREAKOUT",
-   "qty": 2285,
-   "entry_ts": "2026-11-05 14:15:00",
-   "entry_price": 1.096744,
-   "exit_ts": "2026-11-06 11:50:00",
-   "exit_price": 1.095007,
-   "gross_pnl": -3.9708,
-   "fees": 1.0016,
-   "net_pnl": -4.9724,
-   "r_multiple": -1.383,
+   "setup_type": "VOLUME_SPIKE",
+   "qty": 2272,
+   "entry_ts": "2026-11-11 13:20:00",
+   "entry_price": 1.097125,
+   "exit_ts": "2026-11-11 13:45:00",
+   "exit_price": 1.095881,
+   "gross_pnl": -2.8263,
+   "fees": 0.9965,
+   "net_pnl": -3.8228,
+   "r_multiple": -1.559,
    "exit_reason": "STOP",
-   "bars_held": 50,
-   "proposal_id": "PROP-8BDF69FEC6",
-   "order_id": "ORD-00007",
-   "risk_at_entry": 3.5954
+   "bars_held": 6,
+   "proposal_id": "PROP-6848433D1F",
+   "order_id": "ORD-00008",
+   "risk_at_entry": 2.4527
   },
   {
    "trade_id": "TRD-00007",
    "symbol": "XAUUSD",
-   "setup_type": "BREAKOUT",
+   "setup_type": "TREND_CHANGE",
    "qty": 1,
-   "entry_ts": "2026-11-05 14:50:00",
-   "entry_price": 2082.724192,
-   "exit_ts": "2026-11-06 09:30:00",
-   "exit_price": 2087.944384,
-   "gross_pnl": 5.2202,
-   "fees": 0.8341,
-   "net_pnl": 4.3861,
-   "r_multiple": 1.356,
-   "exit_reason": "TARGET",
-   "bars_held": 15,
-   "proposal_id": "PROP-E414E8C9DE",
-   "order_id": "ORD-00008",
-   "risk_at_entry": 3.2353
+   "entry_ts": "2026-11-11 09:05:00",
+   "entry_price": 2101.550315,
+   "exit_ts": "2026-11-11 11:45:00",
+   "exit_price": 2096.369376,
+   "gross_pnl": -5.1809,
+   "fees": 0.8396,
+   "net_pnl": -6.0205,
+   "r_multiple": -1.237,
+   "exit_reason": "STOP",
+   "bars_held": 33,
+   "proposal_id": "PROP-5EC01BDFCE",
+   "order_id": "ORD-00006",
+   "risk_at_entry": 4.8664
   },
   {
    "trade_id": "TRD-00006",
-   "symbol": "XAUUSD",
-   "setup_type": "BREAKOUT",
-   "qty": 1,
-   "entry_ts": "2026-11-05 11:00:00",
-   "entry_price": 2068.77642,
-   "exit_ts": "2026-11-05 14:05:00",
-   "exit_price": 2080.511195,
-   "gross_pnl": 11.7348,
-   "fees": 0.8299,
-   "net_pnl": 10.9049,
-   "r_multiple": 1.681,
-   "exit_reason": "TARGET",
-   "bars_held": 38,
-   "proposal_id": "PROP-AB00A56789",
-   "order_id": "ORD-00006",
-   "risk_at_entry": 6.4889
+   "symbol": "EURUSD",
+   "setup_type": "VOLUME_SPIKE",
+   "qty": 2270,
+   "entry_ts": "2026-11-11 10:00:00",
+   "entry_price": 1.099075,
+   "exit_ts": "2026-11-11 10:45:00",
+   "exit_price": 1.09812,
+   "gross_pnl": -2.1669,
+   "fees": 0.9975,
+   "net_pnl": -3.1644,
+   "r_multiple": -1.765,
+   "exit_reason": "STOP",
+   "bars_held": 10,
+   "proposal_id": "PROP-9227D41521",
+   "order_id": "ORD-00007",
+   "risk_at_entry": 1.7929
   },
   {
    "trade_id": "TRD-00005",
    "symbol": "EURUSD",
-   "setup_type": "VOLUME_SPIKE",
-   "qty": 2289,
-   "entry_ts": "2026-11-05 10:05:00",
-   "entry_price": 1.092564,
-   "exit_ts": "2026-11-05 12:25:00",
-   "exit_price": 1.095298,
-   "gross_pnl": 6.2577,
-   "fees": 1.0016,
-   "net_pnl": 5.2561,
-   "r_multiple": 1.355,
-   "exit_reason": "TARGET",
-   "bars_held": 29,
-   "proposal_id": "PROP-3B94E1020C",
+   "setup_type": "TREND_CHANGE",
+   "qty": 2269,
+   "entry_ts": "2026-11-10 13:10:00",
+   "entry_price": 1.100515,
+   "exit_ts": "2026-11-11 09:45:00",
+   "exit_price": 1.09854,
+   "gross_pnl": -4.481,
+   "fees": 0.9979,
+   "net_pnl": -5.4789,
+   "r_multiple": -1.334,
+   "exit_reason": "STOP",
+   "bars_held": 38,
+   "proposal_id": "PROP-933767822E",
    "order_id": "ORD-00004",
-   "risk_at_entry": 3.8795
+   "risk_at_entry": 4.107
   },
   {
    "trade_id": "TRD-00004",
    "symbol": "XAUUSD",
-   "setup_type": "BREAKOUT",
+   "setup_type": "VOLUME_SPIKE",
    "qty": 1,
-   "entry_ts": "2026-11-05 10:05:00",
-   "entry_price": 2062.587682,
-   "exit_ts": "2026-11-05 10:35:00",
-   "exit_price": 2067.583806,
-   "gross_pnl": 4.9961,
-   "fees": 0.826,
-   "net_pnl": 4.1701,
-   "r_multiple": 1.338,
-   "exit_reason": "TARGET",
-   "bars_held": 7,
-   "proposal_id": "PROP-7D745B47A0",
+   "entry_ts": "2026-11-10 13:25:00",
+   "entry_price": 2101.483525,
+   "exit_ts": "2026-11-10 14:10:00",
+   "exit_price": 2099.544581,
+   "gross_pnl": -1.9389,
+   "fees": 0.8402,
+   "net_pnl": -2.7791,
+   "r_multiple": -1.711,
+   "exit_reason": "STOP",
+   "bars_held": 10,
+   "proposal_id": "PROP-82F12673C4",
    "order_id": "ORD-00005",
-   "risk_at_entry": 3.1172
+   "risk_at_entry": 1.624
   },
   {
    "trade_id": "TRD-00003",
-   "symbol": "EURUSD",
-   "setup_type": "VOLUME_SPIKE",
-   "qty": 2296,
-   "entry_ts": "2026-11-04 13:05:00",
-   "entry_price": 1.088683,
-   "exit_ts": "2026-11-04 15:10:00",
-   "exit_price": 1.089648,
-   "gross_pnl": 2.2139,
-   "fees": 1.0003,
-   "net_pnl": 1.2136,
-   "r_multiple": 0.654,
-   "exit_reason": "TARGET",
-   "bars_held": 26,
-   "proposal_id": "PROP-B1F51AF9C2",
-   "order_id": "ORD-00002",
-   "risk_at_entry": 1.8558
+   "symbol": "XAUUSD",
+   "setup_type": "TREND_CHANGE",
+   "qty": 1,
+   "entry_ts": "2026-11-10 11:20:00",
+   "entry_price": 2106.216175,
+   "exit_ts": "2026-11-10 11:45:00",
+   "exit_price": 2103.836522,
+   "gross_pnl": -2.3797,
+   "fees": 0.842,
+   "net_pnl": -3.2217,
+   "r_multiple": -1.561,
+   "exit_reason": "STOP",
+   "bars_held": 6,
+   "proposal_id": "PROP-A060CA6FBF",
+   "order_id": "ORD-00003",
+   "risk_at_entry": 2.064
   },
   {
    "trade_id": "TRD-00002",
-   "symbol": "XAUUSD",
+   "symbol": "EURUSD",
    "setup_type": "VOLUME_SPIKE",
-   "qty": 1,
-   "entry_ts": "2026-11-04 14:05:00",
-   "entry_price": 2054.068544,
-   "exit_ts": "2026-11-04 14:30:00",
-   "exit_price": 2056.931998,
-   "gross_pnl": 2.8635,
-   "fees": 0.8222,
-   "net_pnl": 2.0413,
-   "r_multiple": 0.997,
-   "exit_reason": "TARGET",
-   "bars_held": 6,
-   "proposal_id": "PROP-8A63AF8FEE",
-   "order_id": "ORD-00003",
-   "risk_at_entry": 2.0481
+   "qty": 2271,
+   "entry_ts": "2026-11-10 10:00:00",
+   "entry_price": 1.100545,
+   "exit_ts": "2026-11-10 10:35:00",
+   "exit_price": 1.099429,
+   "gross_pnl": -2.5344,
+   "fees": 0.9992,
+   "net_pnl": -3.5337,
+   "r_multiple": -1.636,
+   "exit_reason": "STOP",
+   "bars_held": 8,
+   "proposal_id": "PROP-C8AE7BC4F4",
+   "order_id": "ORD-00001",
+   "risk_at_entry": 2.1599
   },
   {
    "trade_id": "TRD-00001",
    "symbol": "XAUUSD",
-   "setup_type": "TREND_CHANGE",
+   "setup_type": "VOLUME_SPIKE",
    "qty": 1,
-   "entry_ts": "2026-11-04 12:10:00",
-   "entry_price": 2051.457122,
-   "exit_ts": "2026-11-04 13:55:00",
-   "exit_price": 2053.687673,
-   "gross_pnl": 2.2306,
-   "fees": 0.821,
-   "net_pnl": 1.4095,
-   "r_multiple": 0.814,
-   "exit_reason": "TARGET",
-   "bars_held": 22,
-   "proposal_id": "PROP-156210C2F4",
-   "order_id": "ORD-00001",
-   "risk_at_entry": 1.7308
+   "entry_ts": "2026-11-10 10:20:00",
+   "entry_price": 2106.201743,
+   "exit_ts": "2026-11-10 10:30:00",
+   "exit_price": 2104.285836,
+   "gross_pnl": -1.9159,
+   "fees": 0.8421,
+   "net_pnl": -2.758,
+   "r_multiple": -1.724,
+   "exit_reason": "STOP",
+   "bars_held": 3,
+   "proposal_id": "PROP-BD380AEEBA",
+   "order_id": "ORD-00002",
+   "risk_at_entry": 1.6002
   }
  ],
  "rejections": [
   {
-   "ts": "2026-11-09 11:20:00",
+   "ts": "2026-11-12 14:55:00",
    "symbol": "XAUUSD",
    "stage": "analyst",
-   "reason": "مسافة الوقف 0.038% أقل من الحد الأدنى 0.050%.",
+   "reason": "مسافة الوقف 0.035% أقل من الحد الأدنى 0.050%.",
    "proposal_id": "",
    "detail": ""
   },
   {
-   "ts": "2026-11-09 11:00:00",
+   "ts": "2026-11-12 14:55:00",
    "symbol": "EURUSD",
    "stage": "risk",
    "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-E44FA1BC5F",
+   "proposal_id": "PROP-7AA8FEECCE",
    "detail": ""
   },
   {
-   "ts": "2026-11-09 10:30:00",
+   "ts": "2026-11-12 13:45:00",
    "symbol": "XAUUSD",
+   "stage": "analyst",
+   "reason": "مسافة الوقف 0.041% أقل من الحد الأدنى 0.050%.",
+   "proposal_id": "",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 13:35:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-B476DD2044",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 13:30:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-8B9F87C996",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 13:15:00",
+   "symbol": "XAUUSD",
+   "stage": "analyst",
+   "reason": "مسافة الوقف 0.043% أقل من الحد الأدنى 0.050%.",
+   "proposal_id": "",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 12:30:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-63C682AE1A",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 12:25:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-C20FE9785A",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 12:15:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-3662D0D08D",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 10:00:00",
+   "symbol": "XAUUSD",
+   "stage": "analyst",
+   "reason": "مسافة الوقف 0.033% أقل من الحد الأدنى 0.050%.",
+   "proposal_id": "",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-12 09:05:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-2E69CC341C",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-11 15:10:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-772A21F4F5",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-11 14:35:00",
+   "symbol": "XAUUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-A0C969C64A",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-11 13:50:00",
+   "symbol": "EURUSD",
    "stage": "analyst",
    "reason": "مسافة الوقف 0.036% أقل من الحد الأدنى 0.050%.",
    "proposal_id": "",
    "detail": ""
   },
   {
-   "ts": "2026-11-09 09:35:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-7100A55300",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-09 09:05:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-549423438D",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 15:00:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-E37DC9277E",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 13:55:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-349F1C50AC",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 13:35:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-8464DC7C77",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 12:55:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-BE7541D4C0",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 12:50:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-0608FD3602",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 12:15:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-7E66D1775B",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 11:55:00",
+   "ts": "2026-11-11 12:30:00",
    "symbol": "XAUUSD",
    "stage": "analyst",
-   "reason": "مسافة الوقف 0.014% أقل من الحد الأدنى 0.050%.",
+   "reason": "مسافة الوقف 0.030% أقل من الحد الأدنى 0.050%.",
    "proposal_id": "",
    "detail": ""
   },
   {
-   "ts": "2026-11-06 10:55:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-E49E8B5640",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 10:25:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-291E0C5559",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-06 09:25:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-ED7E7EB923",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 13:40:00",
+   "ts": "2026-11-11 11:15:00",
    "symbol": "XAUUSD",
    "stage": "risk",
    "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-FC4D2E954B",
+   "proposal_id": "PROP-A5361B3636",
    "detail": ""
   },
   {
-   "ts": "2026-11-05 13:20:00",
+   "ts": "2026-11-11 11:05:00",
+   "symbol": "XAUUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-C289B3348A",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-10 15:05:00",
    "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-AF98D1497B",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-10 14:50:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-E900FC1490",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-10 14:25:00",
+   "symbol": "EURUSD",
+   "stage": "risk",
+   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+   "proposal_id": "PROP-A6E17996A2",
+   "detail": ""
+  },
+  {
+   "ts": "2026-11-10 13:35:00",
+   "symbol": "XAUUSD",
    "stage": "analyst",
-   "reason": "مسافة الوقف 0.046% أقل من الحد الأدنى 0.050%.",
+   "reason": "مسافة الوقف 0.047% أقل من الحد الأدنى 0.050%.",
    "proposal_id": "",
    "detail": ""
   },
   {
-   "ts": "2026-11-05 12:55:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-AC019A8F81",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 12:50:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-F97CC0F216",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 12:05:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-E2EE4EEE7D",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 11:45:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-B846DEE40D",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 11:40:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-88A69DA0FC",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 10:30:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-D908C70FC8",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-05 10:10:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-23EC07DA1D",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 14:55:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-A482067F4F",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 14:45:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-AEC3A5173E",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 14:15:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-973E4C8DC8",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 14:10:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-012F4925BC",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 13:40:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-952A0A8017",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 13:40:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-B9C13271BB",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 13:15:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-E921624E9F",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 13:15:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-FEC44E31C0",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 13:10:00",
-   "symbol": "EURUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-0ED99F59B0",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 13:00:00",
-   "symbol": "XAUUSD",
-   "stage": "risk",
-   "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
-   "proposal_id": "PROP-22B7609101",
-   "detail": ""
-  },
-  {
-   "ts": "2026-11-04 12:45:00",
+   "ts": "2026-11-10 11:00:00",
    "symbol": "XAUUSD",
    "stage": "analyst",
-   "reason": "مسافة الوقف 0.037% أقل من الحد الأدنى 0.050%.",
+   "reason": "مسافة الوقف 0.034% أقل من الحد الأدنى 0.050%.",
    "proposal_id": "",
    "detail": ""
   }
  ],
  "orders": [
   {
-   "order_id": "ORD-00011",
-   "proposal_id": "PROP-B14E73F987",
+   "order_id": "ORD-00013",
+   "proposal_id": "PROP-73B7C7DDC2",
    "symbol": "XAUUSD",
    "qty": 1,
-   "stop": 2091.76768,
-   "target": 2107.81561,
+   "stop": 2085.087672,
+   "target": 2089.788066,
    "status": "FILLED",
-   "created_ts": "2026-11-09 09:00:00",
-   "created_index": 228,
-   "fill_ts": "2026-11-09 09:05:00",
-   "fill_price": 2097.431558,
-   "fee": 0.419486,
+   "created_ts": "2026-11-12 14:20:00",
+   "created_index": 252,
+   "fill_ts": "2026-11-12 14:25:00",
+   "fill_price": 2086.967468,
+   "fee": 0.417393,
+   "note": "TREND_CHANGE"
+  },
+  {
+   "order_id": "ORD-00012",
+   "proposal_id": "PROP-201C26DBEA",
+   "symbol": "EURUSD",
+   "qty": 2262,
+   "stop": 1.099527,
+   "target": 1.105896,
+   "status": "FILLED",
+   "created_ts": "2026-11-12 13:10:00",
+   "created_index": 238,
+   "fill_ts": "2026-11-12 13:15:00",
+   "fill_price": 1.101815,
+   "fee": 0.498461,
+   "note": "BREAKOUT"
+  },
+  {
+   "order_id": "ORD-00011",
+   "proposal_id": "PROP-9F455C3228",
+   "symbol": "EURUSD",
+   "qty": 2268,
+   "stop": 1.097109,
+   "target": 1.100712,
+   "status": "FILLED",
+   "created_ts": "2026-11-12 11:10:00",
+   "created_index": 214,
+   "fill_ts": "2026-11-12 11:15:00",
+   "fill_price": 1.098475,
+   "fee": 0.498268,
    "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00010",
-   "proposal_id": "PROP-21C58FCA42",
+   "proposal_id": "PROP-230D8D2831",
    "symbol": "EURUSD",
-   "qty": 2284,
-   "stop": 1.095053,
-   "target": 1.100053,
+   "qty": 2273,
+   "stop": 1.095498,
+   "target": 1.098054,
    "status": "FILLED",
-   "created_ts": "2026-11-06 12:50:00",
-   "created_index": 196,
-   "fill_ts": "2026-11-06 12:55:00",
-   "fill_price": 1.096885,
-   "fee": 0.501057,
-   "note": "TREND_CHANGE"
+   "created_ts": "2026-11-11 15:00:00",
+   "created_index": 182,
+   "fill_ts": "2026-11-11 15:05:00",
+   "fill_price": 1.096514,
+   "fee": 0.498475,
+   "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00009",
-   "proposal_id": "PROP-37FAB8231C",
+   "proposal_id": "PROP-0FBD6CAFA8",
    "symbol": "XAUUSD",
    "qty": 1,
-   "stop": 2084.015063,
-   "target": 2097.994125,
+   "stop": 2092.320772,
+   "target": 2098.474726,
    "status": "FILLED",
-   "created_ts": "2026-11-06 09:55:00",
-   "created_index": 161,
-   "fill_ts": "2026-11-06 10:00:00",
-   "fill_price": 2088.988051,
-   "fee": 0.417798,
+   "created_ts": "2026-11-11 14:20:00",
+   "created_index": 174,
+   "fill_ts": "2026-11-11 14:25:00",
+   "fill_price": 2094.686246,
+   "fee": 0.418937,
    "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00008",
-   "proposal_id": "PROP-E414E8C9DE",
-   "symbol": "XAUUSD",
-   "qty": 1,
-   "stop": 2079.488933,
-   "target": 2088.257623,
+   "proposal_id": "PROP-6848433D1F",
+   "symbol": "EURUSD",
+   "qty": 2272,
+   "stop": 1.096045,
+   "target": 1.098791,
    "status": "FILLED",
-   "created_ts": "2026-11-05 14:45:00",
-   "created_index": 141,
-   "fill_ts": "2026-11-05 14:50:00",
-   "fill_price": 2082.724192,
-   "fee": 0.416545,
-   "note": "BREAKOUT"
+   "created_ts": "2026-11-11 13:15:00",
+   "created_index": 161,
+   "fill_ts": "2026-11-11 13:20:00",
+   "fill_price": 1.097125,
+   "fee": 0.498533,
+   "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00007",
-   "proposal_id": "PROP-8BDF69FEC6",
+   "proposal_id": "PROP-9227D41521",
    "symbol": "EURUSD",
-   "qty": 2285,
-   "stop": 1.095171,
-   "target": 1.099399,
+   "qty": 2270,
+   "stop": 1.098285,
+   "target": 1.10016,
    "status": "FILLED",
-   "created_ts": "2026-11-05 14:10:00",
-   "created_index": 134,
-   "fill_ts": "2026-11-05 14:15:00",
-   "fill_price": 1.096744,
-   "fee": 0.501212,
-   "note": "BREAKOUT"
+   "created_ts": "2026-11-11 09:55:00",
+   "created_index": 121,
+   "fill_ts": "2026-11-11 10:00:00",
+   "fill_price": 1.099075,
+   "fee": 0.49898,
+   "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00006",
-   "proposal_id": "PROP-AB00A56789",
+   "proposal_id": "PROP-5EC01BDFCE",
    "symbol": "XAUUSD",
    "qty": 1,
-   "stop": 2062.287566,
-   "target": 2080.823318,
+   "stop": 2096.683879,
+   "target": 2110.337633,
    "status": "FILLED",
-   "created_ts": "2026-11-05 10:55:00",
-   "created_index": 95,
-   "fill_ts": "2026-11-05 11:00:00",
-   "fill_price": 2068.77642,
-   "fee": 0.413755,
-   "note": "BREAKOUT"
+   "created_ts": "2026-11-11 09:00:00",
+   "created_index": 110,
+   "fill_ts": "2026-11-11 09:05:00",
+   "fill_price": 2101.550315,
+   "fee": 0.42031,
+   "note": "TREND_CHANGE"
   },
   {
    "order_id": "ORD-00005",
-   "proposal_id": "PROP-7D745B47A0",
+   "proposal_id": "PROP-82F12673C4",
    "symbol": "XAUUSD",
    "qty": 1,
-   "stop": 2059.470515,
-   "target": 2067.89399,
+   "stop": 2099.85956,
+   "target": 2103.785929,
    "status": "FILLED",
-   "created_ts": "2026-11-05 10:00:00",
+   "created_ts": "2026-11-10 13:20:00",
    "created_index": 84,
-   "fill_ts": "2026-11-05 10:05:00",
-   "fill_price": 2062.587682,
-   "fee": 0.412518,
-   "note": "BREAKOUT"
+   "fill_ts": "2026-11-10 13:25:00",
+   "fill_price": 2101.483525,
+   "fee": 0.420297,
+   "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00004",
-   "proposal_id": "PROP-3B94E1020C",
+   "proposal_id": "PROP-933767822E",
    "symbol": "EURUSD",
-   "qty": 2289,
-   "stop": 1.090869,
-   "target": 1.095462,
+   "qty": 2269,
+   "stop": 1.098705,
+   "target": 1.10364,
    "status": "FILLED",
-   "created_ts": "2026-11-05 10:00:00",
-   "created_index": 84,
-   "fill_ts": "2026-11-05 10:05:00",
-   "fill_price": 1.092564,
-   "fee": 0.500176,
-   "note": "VOLUME_SPIKE"
+   "created_ts": "2026-11-10 13:05:00",
+   "created_index": 81,
+   "fill_ts": "2026-11-10 13:10:00",
+   "fill_price": 1.100515,
+   "fee": 0.499414,
+   "note": "TREND_CHANGE"
   },
   {
    "order_id": "ORD-00003",
-   "proposal_id": "PROP-8A63AF8FEE",
+   "proposal_id": "PROP-A060CA6FBF",
    "symbol": "XAUUSD",
    "qty": 1,
-   "stop": 2052.020428,
-   "target": 2057.240584,
+   "stop": 2104.152145,
+   "target": 2109.39658,
    "status": "FILLED",
-   "created_ts": "2026-11-04 14:00:00",
-   "created_index": 54,
-   "fill_ts": "2026-11-04 14:05:00",
-   "fill_price": 2054.068544,
-   "fee": 0.410814,
-   "note": "VOLUME_SPIKE"
+   "created_ts": "2026-11-10 11:15:00",
+   "created_index": 59,
+   "fill_ts": "2026-11-10 11:20:00",
+   "fill_price": 2106.216175,
+   "fee": 0.421243,
+   "note": "TREND_CHANGE"
   },
   {
    "order_id": "ORD-00002",
-   "proposal_id": "PROP-B1F51AF9C2",
-   "symbol": "EURUSD",
-   "qty": 2296,
-   "stop": 1.087875,
-   "target": 1.089811,
+   "proposal_id": "PROP-BD380AEEBA",
+   "symbol": "XAUUSD",
+   "qty": 1,
+   "stop": 2104.601526,
+   "target": 2108.454529,
    "status": "FILLED",
-   "created_ts": "2026-11-04 13:00:00",
-   "created_index": 42,
-   "fill_ts": "2026-11-04 13:05:00",
-   "fill_price": 1.088683,
-   "fee": 0.499923,
+   "created_ts": "2026-11-10 10:15:00",
+   "created_index": 47,
+   "fill_ts": "2026-11-10 10:20:00",
+   "fill_price": 2106.201743,
+   "fee": 0.42124,
    "note": "VOLUME_SPIKE"
   },
   {
    "order_id": "ORD-00001",
-   "proposal_id": "PROP-156210C2F4",
-   "symbol": "XAUUSD",
-   "qty": 1,
-   "stop": 2049.726289,
-   "target": 2053.995772,
+   "proposal_id": "PROP-C8AE7BC4F4",
+   "symbol": "EURUSD",
+   "qty": 2271,
+   "stop": 1.099594,
+   "target": 1.101953,
    "status": "FILLED",
-   "created_ts": "2026-11-04 12:05:00",
-   "created_index": 31,
-   "fill_ts": "2026-11-04 12:10:00",
-   "fill_price": 2051.457122,
-   "fee": 0.410291,
-   "note": "TREND_CHANGE"
+   "created_ts": "2026-11-10 09:55:00",
+   "created_index": 43,
+   "fill_ts": "2026-11-10 10:00:00",
+   "fill_price": 1.100545,
+   "fee": 0.499868,
+   "note": "VOLUME_SPIKE"
   }
  ],
  "equity_curve": [
   [
-   "2026-11-04 11:15:00",
+   "2026-11-09 14:35:00",
    10000.0
   ],
   [
-   "2026-11-04 11:20:00",
+   "2026-11-09 14:40:00",
    10000.0
   ],
   [
-   "2026-11-04 11:25:00",
+   "2026-11-09 14:45:00",
    10000.0
   ],
   [
-   "2026-11-04 11:30:00",
+   "2026-11-09 14:50:00",
    10000.0
   ],
   [
-   "2026-11-04 11:35:00",
+   "2026-11-09 14:55:00",
    10000.0
   ],
   [
-   "2026-11-04 11:40:00",
+   "2026-11-09 15:00:00",
    10000.0
   ],
   [
-   "2026-11-04 11:45:00",
+   "2026-11-09 15:05:00",
    10000.0
   ],
   [
-   "2026-11-04 11:50:00",
+   "2026-11-09 15:10:00",
    10000.0
   ],
   [
-   "2026-11-04 11:55:00",
+   "2026-11-09 15:15:00",
    10000.0
   ],
   [
-   "2026-11-04 12:00:00",
+   "2026-11-09 15:20:00",
    10000.0
   ],
   [
-   "2026-11-04 12:05:00",
+   "2026-11-09 15:25:00",
    10000.0
   ],
   [
-   "2026-11-04 12:10:00",
+   "2026-11-10 09:00:00",
    10000.0
   ],
   [
-   "2026-11-04 12:15:00",
-   9999.34
+   "2026-11-10 09:05:00",
+   10000.0
   ],
   [
-   "2026-11-04 12:20:00",
-   9999.5
+   "2026-11-10 09:10:00",
+   10000.0
   ],
   [
-   "2026-11-04 12:25:00",
+   "2026-11-10 09:15:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:20:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:25:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:30:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:35:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:40:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:45:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:50:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 09:55:00",
+   10000.0
+  ],
+  [
+   "2026-11-10 10:00:00",
+   9998.51
+  ],
+  [
+   "2026-11-10 10:05:00",
    9999.17
   ],
   [
-   "2026-11-04 12:30:00",
-   9999.17
+   "2026-11-10 10:10:00",
+   9998.76
   ],
   [
-   "2026-11-04 12:35:00",
-   9998.54
+   "2026-11-10 10:15:00",
+   9999.13
   ],
   [
-   "2026-11-04 12:40:00",
-   9998.68
+   "2026-11-10 10:20:00",
+   9998.85
   ],
   [
-   "2026-11-04 12:45:00",
-   9998.55
+   "2026-11-10 10:25:00",
+   9997.41
   ],
   [
-   "2026-11-04 12:50:00",
-   9998.7
+   "2026-11-10 10:30:00",
+   9996.83
   ],
   [
-   "2026-11-04 12:55:00",
-   9999.59
+   "2026-11-10 10:35:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:00:00",
-   9999.68
+   "2026-11-10 10:40:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:05:00",
-   9999.18
+   "2026-11-10 10:45:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:10:00",
-   10000.1
+   "2026-11-10 10:50:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:15:00",
-   10001.1
+   "2026-11-10 10:55:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:20:00",
-   10001.11
+   "2026-11-10 11:00:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:25:00",
-   10002.17
+   "2026-11-10 11:05:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:30:00",
-   10001.79
+   "2026-11-10 11:10:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:35:00",
-   10001.33
+   "2026-11-10 11:15:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:40:00",
-   10002.18
+   "2026-11-10 11:20:00",
+   9993.71
   ],
   [
-   "2026-11-04 13:45:00",
-   10002.34
+   "2026-11-10 11:25:00",
+   9993.16
   ],
   [
-   "2026-11-04 13:50:00",
-   10002.24
+   "2026-11-10 11:30:00",
+   9992.66
   ],
   [
-   "2026-11-04 13:55:00",
-   10001.54
+   "2026-11-10 11:35:00",
+   9991.91
   ],
   [
-   "2026-11-04 14:00:00",
-   10001.52
+   "2026-11-10 11:40:00",
+   9991.85
   ],
   [
-   "2026-11-04 14:05:00",
-   10001.54
+   "2026-11-10 11:45:00",
+   9991.43
   ],
   [
-   "2026-11-04 14:10:00",
-   10000.86
+   "2026-11-10 11:50:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:15:00",
-   10001.02
+   "2026-11-10 11:55:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:20:00",
-   10002.23
+   "2026-11-10 12:00:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:25:00",
-   10002.98
+   "2026-11-10 12:05:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:30:00",
-   10004.3
+   "2026-11-10 12:10:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:35:00",
-   10004.87
+   "2026-11-10 12:15:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:40:00",
-   10004.67
+   "2026-11-10 12:20:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:45:00",
-   10004.78
+   "2026-11-10 12:25:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:50:00",
-   10004.0
+   "2026-11-10 12:30:00",
+   9990.49
   ],
   [
-   "2026-11-04 14:55:00",
-   10004.37
+   "2026-11-10 12:35:00",
+   9990.49
   ],
   [
-   "2026-11-04 15:00:00",
-   10004.39
+   "2026-11-10 12:40:00",
+   9990.49
   ],
   [
-   "2026-11-04 15:05:00",
-   10005.03
+   "2026-11-10 12:45:00",
+   9990.49
   ],
   [
-   "2026-11-04 15:10:00",
-   10004.66
+   "2026-11-10 12:50:00",
+   9990.49
   ],
   [
-   "2026-11-04 15:15:00",
-   10004.66
+   "2026-11-10 12:55:00",
+   9990.49
   ],
   [
-   "2026-11-04 15:20:00",
-   10004.66
+   "2026-11-10 13:00:00",
+   9990.49
   ],
   [
-   "2026-11-04 15:25:00",
-   10004.66
+   "2026-11-10 13:05:00",
+   9990.49
   ],
   [
-   "2026-11-05 09:00:00",
-   10004.66
+   "2026-11-10 13:10:00",
+   9989.02
   ],
   [
-   "2026-11-05 09:05:00",
-   10004.66
+   "2026-11-10 13:15:00",
+   9988.48
   ],
   [
-   "2026-11-05 09:10:00",
-   10004.66
+   "2026-11-10 13:20:00",
+   9987.57
   ],
   [
-   "2026-11-05 09:15:00",
-   10004.66
+   "2026-11-10 13:25:00",
+   9987.53
   ],
   [
-   "2026-11-05 09:20:00",
-   10004.66
+   "2026-11-10 13:30:00",
+   9986.61
   ],
   [
-   "2026-11-05 09:25:00",
-   10004.66
+   "2026-11-10 13:35:00",
+   9986.47
   ],
   [
-   "2026-11-05 09:30:00",
-   10004.66
+   "2026-11-10 13:40:00",
+   9986.14
   ],
   [
-   "2026-11-05 09:35:00",
-   10004.66
+   "2026-11-10 13:45:00",
+   9986.43
   ],
   [
-   "2026-11-05 09:40:00",
-   10004.66
+   "2026-11-10 13:50:00",
+   9986.3
   ],
   [
-   "2026-11-05 09:45:00",
-   10004.66
+   "2026-11-10 13:55:00",
+   9986.1
   ],
   [
-   "2026-11-05 09:50:00",
-   10004.66
+   "2026-11-10 14:00:00",
+   9985.75
   ],
   [
-   "2026-11-05 09:55:00",
-   10004.66
+   "2026-11-10 14:05:00",
+   9984.91
   ],
   [
-   "2026-11-05 10:00:00",
-   10004.66
+   "2026-11-10 14:10:00",
+   9984.94
   ],
   [
-   "2026-11-05 10:05:00",
-   10004.25
+   "2026-11-10 14:15:00",
+   9984.13
   ],
   [
-   "2026-11-05 10:10:00",
-   10004.51
+   "2026-11-10 14:20:00",
+   9983.73
   ],
   [
-   "2026-11-05 10:15:00",
-   10004.92
+   "2026-11-10 14:25:00",
+   9984.47
   ],
   [
-   "2026-11-05 10:20:00",
-   10005.93
+   "2026-11-10 14:30:00",
+   9984.36
   ],
   [
-   "2026-11-05 10:25:00",
-   10006.28
+   "2026-11-10 14:35:00",
+   9984.43
   ],
   [
-   "2026-11-05 10:30:00",
-   10007.76
+   "2026-11-10 14:40:00",
+   9984.79
   ],
   [
-   "2026-11-05 10:35:00",
-   10007.87
+   "2026-11-10 14:45:00",
+   9984.63
   ],
   [
-   "2026-11-05 10:40:00",
-   10008.58
+   "2026-11-10 14:50:00",
+   9984.68
   ],
   [
-   "2026-11-05 10:45:00",
-   10009.72
+   "2026-11-10 14:55:00",
+   9983.95
   ],
   [
-   "2026-11-05 10:50:00",
-   10009.72
+   "2026-11-10 15:00:00",
+   9984.02
   ],
   [
-   "2026-11-05 10:55:00",
-   10009.52
+   "2026-11-10 15:05:00",
+   9984.81
   ],
   [
-   "2026-11-05 11:00:00",
-   10009.79
+   "2026-11-10 15:10:00",
+   9984.72
   ],
   [
-   "2026-11-05 11:05:00",
-   10008.22
+   "2026-11-10 15:15:00",
+   9984.97
   ],
   [
-   "2026-11-05 11:10:00",
-   10009.18
+   "2026-11-10 15:20:00",
+   9985.65
   ],
   [
-   "2026-11-05 11:15:00",
-   10009.73
+   "2026-11-10 15:25:00",
+   9986.31
   ],
   [
-   "2026-11-05 11:20:00",
-   10010.25
+   "2026-11-11 09:00:00",
+   9986.24
   ],
   [
-   "2026-11-05 11:25:00",
-   10010.73
+   "2026-11-11 09:05:00",
+   9986.27
   ],
   [
-   "2026-11-05 11:30:00",
-   10010.37
+   "2026-11-11 09:10:00",
+   9984.49
   ],
   [
-   "2026-11-05 11:35:00",
-   10011.6
+   "2026-11-11 09:15:00",
+   9983.51
   ],
   [
-   "2026-11-05 11:40:00",
-   10011.96
+   "2026-11-11 09:20:00",
+   9982.0
   ],
   [
-   "2026-11-05 11:45:00",
-   10012.93
+   "2026-11-11 09:25:00",
+   9981.83
   ],
   [
-   "2026-11-05 11:50:00",
-   10014.49
+   "2026-11-11 09:30:00",
+   9982.97
   ],
   [
-   "2026-11-05 11:55:00",
-   10016.18
+   "2026-11-11 09:35:00",
+   9982.58
   ],
   [
-   "2026-11-05 12:00:00",
-   10016.94
+   "2026-11-11 09:40:00",
+   9981.42
   ],
   [
-   "2026-11-05 12:05:00",
-   10017.52
+   "2026-11-11 09:45:00",
+   9979.18
   ],
   [
-   "2026-11-05 12:10:00",
-   10018.31
+   "2026-11-11 09:50:00",
+   9979.24
   ],
   [
-   "2026-11-05 12:15:00",
-   10019.33
+   "2026-11-11 09:55:00",
+   9979.44
   ],
   [
-   "2026-11-05 12:20:00",
-   10019.19
+   "2026-11-11 10:00:00",
+   9978.94
   ],
   [
-   "2026-11-05 12:25:00",
-   10019.16
+   "2026-11-11 10:05:00",
+   9977.47
   ],
   [
-   "2026-11-05 12:30:00",
-   10019.21
+   "2026-11-11 10:10:00",
+   9977.39
   ],
   [
-   "2026-11-05 12:35:00",
-   10019.61
+   "2026-11-11 10:15:00",
+   9976.6
   ],
   [
-   "2026-11-05 12:40:00",
-   10020.68
+   "2026-11-11 10:20:00",
+   9977.32
   ],
   [
-   "2026-11-05 12:45:00",
-   10020.66
+   "2026-11-11 10:25:00",
+   9976.94
   ],
   [
-   "2026-11-05 12:50:00",
-   10020.5
+   "2026-11-11 10:30:00",
+   9976.32
   ],
   [
-   "2026-11-05 12:55:00",
-   10020.94
+   "2026-11-11 10:35:00",
+   9976.76
   ],
   [
-   "2026-11-05 13:00:00",
-   10022.22
+   "2026-11-11 10:40:00",
+   9977.1
   ],
   [
-   "2026-11-05 13:05:00",
-   10022.04
+   "2026-11-11 10:45:00",
+   9975.67
   ],
   [
-   "2026-11-05 13:10:00",
-   10022.11
+   "2026-11-11 10:50:00",
+   9975.77
   ],
   [
-   "2026-11-05 13:15:00",
-   10022.57
+   "2026-11-11 10:55:00",
+   9976.06
   ],
   [
-   "2026-11-05 13:20:00",
-   10022.77
+   "2026-11-11 11:00:00",
+   9975.82
   ],
   [
-   "2026-11-05 13:25:00",
-   10023.23
+   "2026-11-11 11:05:00",
+   9976.31
   ],
   [
-   "2026-11-05 13:30:00",
-   10023.92
+   "2026-11-11 11:10:00",
+   9976.43
   ],
   [
-   "2026-11-05 13:35:00",
-   10024.58
+   "2026-11-11 11:15:00",
+   9976.61
   ],
   [
-   "2026-11-05 13:40:00",
-   10024.67
+   "2026-11-11 11:20:00",
+   9976.54
   ],
   [
-   "2026-11-05 13:45:00",
-   10025.13
+   "2026-11-11 11:25:00",
+   9976.38
   ],
   [
-   "2026-11-05 13:50:00",
-   10024.62
+   "2026-11-11 11:30:00",
+   9975.64
   ],
   [
-   "2026-11-05 13:55:00",
-   10024.26
+   "2026-11-11 11:35:00",
+   9974.94
   ],
   [
-   "2026-11-05 14:00:00",
-   10024.93
+   "2026-11-11 11:40:00",
+   9974.26
   ],
   [
-   "2026-11-05 14:05:00",
-   10025.23
+   "2026-11-11 11:45:00",
+   9974.49
   ],
   [
-   "2026-11-05 14:10:00",
-   10025.0
+   "2026-11-11 11:50:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:15:00",
-   10024.53
+   "2026-11-11 11:55:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:20:00",
-   10024.83
+   "2026-11-11 12:00:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:25:00",
-   10025.1
+   "2026-11-11 12:05:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:30:00",
-   10025.65
+   "2026-11-11 12:10:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:35:00",
-   10025.35
+   "2026-11-11 12:15:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:40:00",
-   10025.35
+   "2026-11-11 12:20:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:45:00",
-   10025.86
+   "2026-11-11 12:25:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:50:00",
-   10025.44
+   "2026-11-11 12:30:00",
+   9973.04
   ],
   [
-   "2026-11-05 14:55:00",
-   10024.67
+   "2026-11-11 12:35:00",
+   9973.04
   ],
   [
-   "2026-11-05 15:00:00",
-   10025.74
+   "2026-11-11 12:40:00",
+   9973.04
   ],
   [
-   "2026-11-05 15:05:00",
-   10026.66
+   "2026-11-11 12:45:00",
+   9973.04
   ],
   [
-   "2026-11-05 15:10:00",
-   10027.27
+   "2026-11-11 12:50:00",
+   9973.04
   ],
   [
-   "2026-11-05 15:15:00",
-   10028.14
+   "2026-11-11 12:55:00",
+   9973.04
   ],
   [
-   "2026-11-05 15:20:00",
-   10029.01
+   "2026-11-11 13:00:00",
+   9973.04
   ],
   [
-   "2026-11-05 15:25:00",
-   10029.12
+   "2026-11-11 13:05:00",
+   9973.04
   ],
   [
-   "2026-11-06 09:00:00",
-   10029.41
+   "2026-11-11 13:10:00",
+   9973.04
   ],
   [
-   "2026-11-06 09:05:00",
-   10029.87
+   "2026-11-11 13:15:00",
+   9973.04
   ],
   [
-   "2026-11-06 09:10:00",
-   10030.53
+   "2026-11-11 13:20:00",
+   9971.92
   ],
   [
-   "2026-11-06 09:15:00",
-   10030.61
+   "2026-11-11 13:25:00",
+   9971.26
   ],
   [
-   "2026-11-06 09:20:00",
-   10032.05
+   "2026-11-11 13:30:00",
+   9971.35
   ],
   [
-   "2026-11-06 09:25:00",
-   10032.33
+   "2026-11-11 13:35:00",
+   9970.74
   ],
   [
-   "2026-11-06 09:30:00",
-   10033.4
+   "2026-11-11 13:40:00",
+   9970.63
   ],
   [
-   "2026-11-06 09:35:00",
-   10033.19
+   "2026-11-11 13:45:00",
+   9969.22
   ],
   [
-   "2026-11-06 09:40:00",
-   10033.07
+   "2026-11-11 13:50:00",
+   9969.22
   ],
   [
-   "2026-11-06 09:45:00",
-   10033.51
+   "2026-11-11 13:55:00",
+   9969.22
   ],
   [
-   "2026-11-06 09:50:00",
-   10033.37
+   "2026-11-11 14:00:00",
+   9969.22
   ],
   [
-   "2026-11-06 09:55:00",
-   10032.94
+   "2026-11-11 14:05:00",
+   9969.22
   ],
   [
-   "2026-11-06 10:00:00",
-   10032.14
+   "2026-11-11 14:10:00",
+   9969.22
   ],
   [
-   "2026-11-06 10:05:00",
-   10031.68
+   "2026-11-11 14:15:00",
+   9969.22
   ],
   [
-   "2026-11-06 10:10:00",
-   10033.44
+   "2026-11-11 14:20:00",
+   9969.22
   ],
   [
-   "2026-11-06 10:15:00",
-   10032.65
+   "2026-11-11 14:25:00",
+   9969.22
   ],
   [
-   "2026-11-06 10:20:00",
-   10032.52
+   "2026-11-11 14:30:00",
+   9968.06
   ],
   [
-   "2026-11-06 10:25:00",
-   10031.7
+   "2026-11-11 14:35:00",
+   9968.16
   ],
   [
-   "2026-11-06 10:30:00",
-   10033.0
+   "2026-11-11 14:40:00",
+   9968.48
   ],
   [
-   "2026-11-06 10:35:00",
-   10032.4
+   "2026-11-11 14:45:00",
+   9968.44
   ],
   [
-   "2026-11-06 10:40:00",
-   10031.97
+   "2026-11-11 14:50:00",
+   9968.42
   ],
   [
-   "2026-11-06 10:45:00",
-   10032.07
+   "2026-11-11 14:55:00",
+   9968.52
   ],
   [
-   "2026-11-06 10:50:00",
-   10031.74
+   "2026-11-11 15:00:00",
+   9968.94
   ],
   [
-   "2026-11-06 10:55:00",
-   10032.15
+   "2026-11-11 15:05:00",
+   9967.98
   ],
   [
-   "2026-11-06 11:00:00",
-   10032.38
+   "2026-11-11 15:10:00",
+   9968.04
   ],
   [
-   "2026-11-06 11:05:00",
-   10032.92
+   "2026-11-11 15:15:00",
+   9969.46
   ],
   [
-   "2026-11-06 11:10:00",
-   10032.52
+   "2026-11-11 15:20:00",
+   9969.09
   ],
   [
-   "2026-11-06 11:15:00",
-   10032.86
+   "2026-11-11 15:25:00",
+   9968.45
   ],
   [
-   "2026-11-06 11:20:00",
-   10033.11
+   "2026-11-12 09:00:00",
+   9968.74
   ],
   [
-   "2026-11-06 11:25:00",
-   10031.85
+   "2026-11-12 09:05:00",
+   9968.77
   ],
   [
-   "2026-11-06 11:30:00",
-   10030.9
+   "2026-11-12 09:10:00",
+   9969.43
   ],
   [
-   "2026-11-06 11:35:00",
-   10030.89
+   "2026-11-12 09:15:00",
+   9968.74
   ],
   [
-   "2026-11-06 11:40:00",
-   10029.99
+   "2026-11-12 09:20:00",
+   9968.36
   ],
   [
-   "2026-11-06 11:45:00",
-   10029.14
+   "2026-11-12 09:25:00",
+   9969.11
   ],
   [
-   "2026-11-06 11:50:00",
-   10026.52
+   "2026-11-12 09:30:00",
+   9968.83
   ],
   [
-   "2026-11-06 11:55:00",
-   10025.92
+   "2026-11-12 09:35:00",
+   9969.2
   ],
   [
-   "2026-11-06 12:00:00",
-   10025.93
+   "2026-11-12 09:40:00",
+   9969.58
   ],
   [
-   "2026-11-06 12:05:00",
-   10026.84
+   "2026-11-12 09:45:00",
+   9969.16
   ],
   [
-   "2026-11-06 12:10:00",
-   10026.17
+   "2026-11-12 09:50:00",
+   9969.15
   ],
   [
-   "2026-11-06 12:15:00",
-   10024.94
+   "2026-11-12 09:55:00",
+   9968.9
   ],
   [
-   "2026-11-06 12:20:00",
-   10025.75
+   "2026-11-12 10:00:00",
+   9967.72
   ],
   [
-   "2026-11-06 12:25:00",
-   10025.94
+   "2026-11-12 10:05:00",
+   9968.51
   ],
   [
-   "2026-11-06 12:30:00",
-   10025.11
+   "2026-11-12 10:10:00",
+   9967.83
   ],
   [
-   "2026-11-06 12:35:00",
-   10024.71
+   "2026-11-12 10:15:00",
+   9967.83
   ],
   [
-   "2026-11-06 12:40:00",
-   10024.74
+   "2026-11-12 10:20:00",
+   9967.83
   ],
   [
-   "2026-11-06 12:45:00",
-   10024.25
+   "2026-11-12 10:25:00",
+   9967.83
   ],
   [
-   "2026-11-06 12:50:00",
-   10023.25
+   "2026-11-12 10:30:00",
+   9967.83
   ],
   [
-   "2026-11-06 12:55:00",
-   10023.38
+   "2026-11-12 10:35:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:00:00",
-   10022.54
+   "2026-11-12 10:40:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:05:00",
-   10022.87
+   "2026-11-12 10:45:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:10:00",
-   10022.92
+   "2026-11-12 10:50:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:15:00",
-   10022.56
+   "2026-11-12 10:55:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:20:00",
-   10022.71
+   "2026-11-12 11:00:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:25:00",
-   10022.26
+   "2026-11-12 11:05:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:30:00",
-   10022.78
+   "2026-11-12 11:10:00",
+   9967.83
   ],
   [
-   "2026-11-06 13:35:00",
-   10022.78
+   "2026-11-12 11:15:00",
+   9967.44
   ],
   [
-   "2026-11-06 13:40:00",
-   10022.86
+   "2026-11-12 11:20:00",
+   9967.66
   ],
   [
-   "2026-11-06 13:45:00",
-   10022.74
+   "2026-11-12 11:25:00",
+   9967.69
   ],
   [
-   "2026-11-06 13:50:00",
-   10023.35
+   "2026-11-12 11:30:00",
+   9967.14
   ],
   [
-   "2026-11-06 13:55:00",
-   10022.91
+   "2026-11-12 11:35:00",
+   9967.75
   ],
   [
-   "2026-11-06 14:00:00",
-   10022.79
+   "2026-11-12 11:40:00",
+   9967.53
   ],
   [
-   "2026-11-06 14:05:00",
-   10022.97
+   "2026-11-12 11:45:00",
+   9967.46
   ],
   [
-   "2026-11-06 14:10:00",
-   10024.28
+   "2026-11-12 11:50:00",
+   9967.8
   ],
   [
-   "2026-11-06 14:15:00",
-   10023.12
+   "2026-11-12 11:55:00",
+   9969.05
   ],
   [
-   "2026-11-06 14:20:00",
-   10023.93
+   "2026-11-12 12:00:00",
+   9969.41
   ],
   [
-   "2026-11-06 14:25:00",
-   10024.9
+   "2026-11-12 12:05:00",
+   9969.02
   ],
   [
-   "2026-11-06 14:30:00",
-   10025.24
+   "2026-11-12 12:10:00",
+   9968.84
   ],
   [
-   "2026-11-06 14:35:00",
-   10025.08
+   "2026-11-12 12:15:00",
+   9969.77
   ],
   [
-   "2026-11-06 14:40:00",
-   10023.9
+   "2026-11-12 12:20:00",
+   9970.57
   ],
   [
-   "2026-11-06 14:45:00",
-   10023.78
+   "2026-11-12 12:25:00",
+   9970.68
   ],
   [
-   "2026-11-06 14:50:00",
-   10024.22
+   "2026-11-12 12:30:00",
+   9971.5
   ],
   [
-   "2026-11-06 14:55:00",
-   10024.1
+   "2026-11-12 12:35:00",
+   9971.68
   ],
   [
-   "2026-11-06 15:00:00",
-   10024.88
+   "2026-11-12 12:40:00",
+   9972.2
   ],
   [
-   "2026-11-06 15:05:00",
-   10024.99
+   "2026-11-12 12:45:00",
+   9971.5
   ],
   [
-   "2026-11-06 15:10:00",
-   10024.76
+   "2026-11-12 12:50:00",
+   9971.53
   ],
   [
-   "2026-11-06 15:15:00",
-   10024.12
+   "2026-11-12 12:55:00",
+   9971.53
   ],
   [
-   "2026-11-06 15:20:00",
-   10023.51
+   "2026-11-12 13:00:00",
+   9971.53
   ],
   [
-   "2026-11-06 15:25:00",
-   10023.53
+   "2026-11-12 13:05:00",
+   9971.53
   ],
   [
-   "2026-11-09 09:00:00",
-   10024.42
+   "2026-11-12 13:10:00",
+   9971.53
   ],
   [
-   "2026-11-09 09:05:00",
-   10026.02
+   "2026-11-12 13:15:00",
+   9970.57
   ],
   [
-   "2026-11-09 09:10:00",
-   10026.35
+   "2026-11-12 13:20:00",
+   9970.39
   ],
   [
-   "2026-11-09 09:15:00",
-   10025.78
+   "2026-11-12 13:25:00",
+   9970.37
   ],
   [
-   "2026-11-09 09:20:00",
-   10026.51
+   "2026-11-12 13:30:00",
+   9970.55
   ],
   [
-   "2026-11-09 09:25:00",
-   10026.08
+   "2026-11-12 13:35:00",
+   9971.02
   ],
   [
-   "2026-11-09 09:30:00",
-   10026.56
+   "2026-11-12 13:40:00",
+   9972.43
   ],
   [
-   "2026-11-09 09:35:00",
-   10026.93
+   "2026-11-12 13:45:00",
+   9972.13
   ],
   [
-   "2026-11-09 09:40:00",
-   10027.46
+   "2026-11-12 13:50:00",
+   9972.9
   ],
   [
-   "2026-11-09 09:45:00",
-   10027.84
+   "2026-11-12 13:55:00",
+   9973.74
   ],
   [
-   "2026-11-09 09:50:00",
-   10028.82
+   "2026-11-12 14:00:00",
+   9974.19
   ],
   [
-   "2026-11-09 09:55:00",
-   10029.6
+   "2026-11-12 14:05:00",
+   9974.26
   ],
   [
-   "2026-11-09 10:00:00",
-   10028.17
+   "2026-11-12 14:10:00",
+   9974.44
   ],
   [
-   "2026-11-09 10:05:00",
-   10028.3
+   "2026-11-12 14:15:00",
+   9974.39
   ],
   [
-   "2026-11-09 10:10:00",
-   10027.91
+   "2026-11-12 14:20:00",
+   9974.78
   ],
   [
-   "2026-11-09 10:15:00",
-   10027.85
+   "2026-11-12 14:25:00",
+   9974.94
   ],
   [
-   "2026-11-09 10:20:00",
-   10028.8
+   "2026-11-12 14:30:00",
+   9974.26
   ],
   [
-   "2026-11-09 10:25:00",
-   10027.94
+   "2026-11-12 14:35:00",
+   9974.86
   ],
   [
-   "2026-11-09 10:30:00",
-   10027.59
+   "2026-11-12 14:40:00",
+   9974.82
   ],
   [
-   "2026-11-09 10:35:00",
-   10027.36
+   "2026-11-12 14:45:00",
+   9975.27
   ],
   [
-   "2026-11-09 10:40:00",
-   10028.04
+   "2026-11-12 14:50:00",
+   9975.63
   ],
   [
-   "2026-11-09 10:45:00",
-   10026.62
+   "2026-11-12 14:55:00",
+   9976.35
   ],
   [
-   "2026-11-09 10:50:00",
-   10026.65
-  ],
-  [
-   "2026-11-09 10:55:00",
-   10027.07
-  ],
-  [
-   "2026-11-09 11:00:00",
-   10028.77
-  ],
-  [
-   "2026-11-09 11:05:00",
-   10030.14
-  ],
-  [
-   "2026-11-09 11:10:00",
-   10030.83
-  ],
-  [
-   "2026-11-09 11:15:00",
-   10030.23
-  ],
-  [
-   "2026-11-09 11:20:00",
-   10028.82
-  ],
-  [
-   "2026-11-09 11:25:00",
-   10029.12
-  ],
-  [
-   "2026-11-09 11:30:00",
-   10029.81
-  ],
-  [
-   "2026-11-09 11:35:00",
-   10029.73
-  ],
-  [
-   "2026-11-09 11:35:00",
-   10029.86
+   "2026-11-12 14:55:00",
+   9976.27
   ]
  ],
  "counts": {
-  "journal_total": 10,
-  "rejections_total": 35
+  "journal_total": 11,
+  "rejections_total": 22
  },
  "window": {
   "source": "sample_candles.csv",
-  "start": "2026-11-04 09:30:00",
-  "end": "2026-11-09 11:35:00",
+  "start": "2026-11-09 12:50:00",
+  "end": "2026-11-12 14:55:00",
   "bars": 520,
-  "offset_bars": 324,
+  "offset_bars": 872,
   "source_total_bars": 1560
  },
  "learn": {
   "observations": [
-   "عدد الصفقات المغلقة: 10، صافي النتيجة 29.86 بعد التكاليف (0.30% من رأس المال الافتراضي).",
-   "إجمالي التكاليف المدفوعة (عمولات وانزلاق محتسب في أسعار التنفيذ): 9.40.",
-   "نسبة الصفقات الرابحة 90.0%، ومتوسط الربح 4.17 مقابل متوسط الخسارة -4.97.",
-   "معامل الربح: 7.553 (فوق 1.5 جيد، وفوق 2 قوي، وأقل من 1 يعني خسارة صافية).",
-   "أقصى تراجع: 11.95 (0.12%).",
-   "عدد الإعدادات المرفوضة: 35.",
-   "أكثر مراحل الرفض: risk (30)، analyst (5)",
-   "أسباب الإغلاق: TARGET (7)، STOP (1)، TIME (2)",
-   "أطول سلسلة خسائر متتالية: 1."
+   "عدد الصفقات المغلقة: 11، صافي النتيجة -23.73 بعد التكاليف (-0.24% من رأس المال الافتراضي).",
+   "إجمالي التكاليف المدفوعة (عمولات وانزلاق محتسب في أسعار التنفيذ): 11.10.",
+   "نسبة الصفقات الرابحة 18.2%، ومتوسط الربح 2.91 مقابل متوسط الخسارة -3.81.",
+   "معامل الربح: 0.17 (فوق 1.5 جيد، وفوق 2 قوي، وأقل من 1 يعني خسارة صافية).",
+   "أقصى تراجع: 32.86 (0.33%).",
+   "عدد الإعدادات المرفوضة: 22.",
+   "أكثر مراحل الرفض: risk (14)، analyst (8)",
+   "أسباب الإغلاق: STOP (9)، TARGET (2)",
+   "أطول سلسلة خسائر متتالية: 9."
   ],
   "hypotheses": [
+   "فرضية: أغلب الصفقات تُغلق على الوقف، وقد يكون الوقف قريبًا من السعر أو الدخول متأخرًا بعد الاختراق. تحتاج هذه الفرضية إلى اختبار قبل أي تعديل.",
    "فرضية: التكاليف تستهلك نسبة كبيرة من النتيجة الإجمالية؛ تقليل عدد الصفقات قد يفيد."
   ],
-  "sample_size": 10,
+  "sample_size": 11,
   "note": "ما سبق ملاحظات وفرضيات، وليس نصيحة استثمارية ولا وعدًا بنتيجة."
  },
  "improve": {
   "status": "PROPOSAL",
-  "title": "رفع نسبة الهدف إلى المخاطرة",
+  "title": "رفع عتبة الحجم في إعداد الاختراق",
   "set": {
-   "reward_risk": 2.5
+   "volume_multiplier": 2.0
   },
-  "from": 2.0,
-  "to": 2.5,
-  "rationale": "لم يظهر خطأ موثّق في السجل، فالاقتراح فرضية للاختبار: هدف أكبر لكل صفقة مع نفس الوقف.",
-  "evidence": "معامل الربح الحالي 7.553 على 10 صفقة؛ الفرضية تحتاج مقارنة على بيانات التحقق قبل أي قبول."
+  "from": 1.5,
+  "to": 2.0,
+  "rationale": "معامل الربح أقل من 1، أي أن الدخولات الحالية كثيرة أكثر من اللازم. رفع عتبة الحجم يقلل عدد الدخولات الضعيفة.",
+  "evidence": "معامل الربح 0.17 على 11 صفقة مغلقة."
  },
  "research": {
   "ok": true,
   "segment": {
    "name": "validation",
-   "start": "2026-11-07 10:45:00",
-   "end": "2026-11-08 11:10:00",
-   "bars": 0
+   "start": "2026-11-11 09:17:00",
+   "end": "2026-11-12 00:06:00",
+   "bars": 148
   },
   "change": {
    "status": "PROPOSAL",
-   "title": "رفع نسبة الهدف إلى المخاطرة",
+   "title": "رفع عتبة الحجم في إعداد الاختراق",
    "set": {
-    "reward_risk": 2.5
+    "volume_multiplier": 2.0
    },
-   "from": 2.0,
-   "to": 2.5,
-   "rationale": "لم يظهر خطأ موثّق في السجل، فالاقتراح فرضية للاختبار: هدف أكبر لكل صفقة مع نفس الوقف.",
-   "evidence": "معامل الربح الحالي 7.553 على 10 صفقة؛ الفرضية تحتاج مقارنة على بيانات التحقق قبل أي قبول."
+   "from": 1.5,
+   "to": 2.0,
+   "rationale": "معامل الربح أقل من 1، أي أن الدخولات الحالية كثيرة أكثر من اللازم. رفع عتبة الحجم يقلل عدد الدخولات الضعيفة.",
+   "evidence": "معامل الربح 0.17 على 11 صفقة مغلقة."
   },
-  "baseline": {},
-  "candidate": {},
-  "delta_net_pnl": 0,
+  "baseline": {
+   "starting_cash": 10000.0,
+   "cash": 5401.6,
+   "equity": 9995.39,
+   "net_pnl": -4.6056,
+   "net_pnl_pct": -0.046,
+   "gross_realized": -2.835,
+   "fees_paid": 1.9183,
+   "max_drawdown": 5.19,
+   "max_drawdown_pct": 0.052,
+   "trades": 1,
+   "wins": 0,
+   "losses": 1,
+   "win_rate": 0.0,
+   "avg_win": 0.0,
+   "avg_loss": -3.8345,
+   "profit_factor": 0.0,
+   "rejections": 4,
+   "open_positions": 2,
+   "exposure": 4593.79,
+   "target": 20000.0,
+   "target_note": "هدف تجريبي افتراضي، وليس توقعًا أو وعدًا بأي عائد.",
+   "bars": 148,
+   "rejection_reasons": [
+    {
+     "reason": "مسافة الوقف 0.030% أقل من الحد الأدنى 0.050%.",
+     "count": 1
+    },
+    {
+     "reason": "مسافة الوقف 0.036% أقل من الحد الأدنى 0.050%.",
+     "count": 1
+    },
+    {
+     "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+     "count": 1
+    },
+    {
+     "reason": "بوابة الأوامر مغلقة: عدد الصفقات المفتوحة بلغ الحد الأقصى. | توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+     "count": 1
+    }
+   ]
+  },
+  "candidate": {
+   "starting_cash": 10000.0,
+   "cash": 5405.17,
+   "equity": 9998.96,
+   "net_pnl": -1.0447,
+   "net_pnl_pct": -0.01,
+   "gross_realized": 0,
+   "fees_paid": 0.9188,
+   "max_drawdown": 1.16,
+   "max_drawdown_pct": 0.012,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "win_rate": 0.0,
+   "avg_win": 0.0,
+   "avg_loss": 0.0,
+   "profit_factor": null,
+   "rejections": 3,
+   "open_positions": 2,
+   "exposure": 4593.79,
+   "target": 20000.0,
+   "target_note": "هدف تجريبي افتراضي، وليس توقعًا أو وعدًا بأي عائد.",
+   "bars": 148,
+   "rejection_reasons": [
+    {
+     "reason": "مسافة الوقف 0.030% أقل من الحد الأدنى 0.050%.",
+     "count": 1
+    },
+    {
+     "reason": "مسافة الوقف 0.036% أقل من الحد الأدنى 0.050%.",
+     "count": 1
+    },
+    {
+     "reason": "بوابة الأوامر مغلقة: توجد صفقة مفتوحة بالفعل على هذا الرمز.",
+     "count": 1
+    }
+   ]
+  },
+  "delta_net_pnl": 3.5609,
   "verdict": "لا يوجد دليل كافٍ",
-  "evidence": "إحدى النافذتين بلا بيانات.",
+  "evidence": "حجم العينة أقل من 3 صفقات في إحدى الحالتين.",
   "sealed_test": {
-   "bars": 62,
+   "bars": 142,
    "note": "آخر 20%% من البيانات مختومة ولا تُستخدم في أي مقارنة أو تحسين."
   }
  }
